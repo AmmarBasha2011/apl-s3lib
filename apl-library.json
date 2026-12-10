@@ -1,20 +1,20 @@
 {
-  "name": "s3lib",
-  "package": "s3lib",
-  "version": "1.0.0",
-  "title": "مكتبة s3lib للغة APL",
-  "description": "مكتبة s3lib للغة APL. كلمات عربية للغة APL تلف حزمة s3lib.",
-  "entry": "s3lib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "s3lib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "s3lib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-s3lib"
+ "name": "s3lib",
+ "package": "s3lib",
+ "version": "1.0.0",
+ "title": "مكتبة s3lib للغة APL",
+ "description": "التعامل مع تخزين S3 بأسماء عربية: التوقيع والتدفّق والمجمّعات.",
+ "entry": "s3lib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "s3lib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "s3lib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-s3lib"
 }
